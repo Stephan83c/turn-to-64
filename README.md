@@ -1,0 +1,52 @@
+# Turn to 64
+
+**Livres dont vous êtes le héros, illustrés et en musique, pour Commodore 64 Ultimate.**
+*Illustrated gamebooks with music for the Commodore 64 Ultimate. [English below](#english).*
+
+![Écran de démarrage](images/ecran1.png)
+![La Tour de sel, page de garde](images/ecran2.png)
+![La Tour de sel, un paragraphe](images/ecran3.png)
+
+Le C64 se connecte au serveur `boombass.net`, qui propose les livres. On lit un paragraphe, on choisit la suite ; les objets trouvés en
+chemin ouvrent d'autres choix.
+
+## Télécharger et lancer
+
+1. Prendre `turnto64-0.4.prg` dans la [dernière version](https://github.com/Stephan83c/turn-to-64/releases/latest).
+2. Sur le C64 Ultimate : réseau branché, **Command Interface** activée.
+3. Lancer le `.prg`, puis appuyer sur **espace**.
+
+| Touche | Effet |
+|---|---|
+| 1 à 9 | choisir |
+| espace | page suivante |
+| F1 / F3 | objets / relire |
+| F5 | couper ou remettre la musique |
+| F7 | revenir à la bibliothèque, puis quitter |
+
+La partie est gardée sous le nom que vous tapez. Il n'y a pas de mot de passe : choisissez un nom peu courant.
+
+**Livres** : *La Tour de sel* (français, anglais, espagnol), *Le Puits* (français).
+
+**Limites** : essayé seulement sur un C64 Ultimate PAL, à 1 MHz et sans REU (elle est facultative). Deux C64 derrière la même connexion Internet
+se coupent l'un l'autre.
+
+Une question, un défaut ? Ouvrez une [issue](https://github.com/Stephan83c/turn-to-64/issues).
+
+## English
+
+The C64 connects to `boombass.net`, which serves the books: read a paragraph, choose what happens next.
+
+1. Get `turnto64-0.4.prg` from the [latest release](https://github.com/Stephan83c/turn-to-64/releases/latest).
+2. On the C64 Ultimate, connect to the network and enable the **Command Interface**.
+3. Run the `.prg`, press **space**, pick your language.
+
+Keys: 1-9 choose, space next page, F1 items, F3 reread, F5 music, F7 library, then quit. Your game is saved under the name you type; there is no
+password, so pick an unusual one. *La Tour de sel* is available in English. Tested on a PAL machine only.
+
+## Licence
+
+© 2026 Stéphan CHEHADE. Gratuit pour un usage **non commercial** ([PolyForm Noncommercial 1.0.0](LICENSE), [NOTICE](NOTICE)). Usage commercial : sur
+accord payant, voir [LICENCE-COMMERCIALE.md](LICENCE-COMMERCIALE.md). Ce dépôt contient le programme, pas son code source.
+
+*Free for noncommercial use. Commercial use requires a paid agreement.*
