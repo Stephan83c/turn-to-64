@@ -26,7 +26,7 @@ chemin ouvrent d'autres choix.
 
 La partie est gardée sous le nom que vous tapez. Il n'y a pas de mot de passe : choisissez un nom peu courant.
 
-**Livres** : *La Tour de sel* (français, anglais, espagnol), *Le Puits* (français).
+**Livres** : *La Tour de sel* (français, anglais, espagnol), *Le Puits* (français, anglais, espagnol).
 
 **Limites** : essayé seulement sur un C64 Ultimate PAL, à 1 MHz et sans REU (elle est facultative). Deux C64 derrière la même connexion Internet
 se coupent l'un l'autre.
@@ -42,7 +42,7 @@ The C64 connects to `boombass.net`, which serves the books: read a paragraph, ch
 3. Run the `.prg`, press **space**, pick your language.
 
 Keys: 1-9 choose, space next page, F1 items, F3 reread, F5 music, F7 library, then quit. Your game is saved under the name you type; there is no
-password, so pick an unusual one. *La Tour de sel* is available in English. Tested on a PAL machine only.
+password, so pick an unusual one. Both books, *The Salt Tower* and *The Well*, are available in English. Tested on a PAL machine only.
 
 ## Licence
 
