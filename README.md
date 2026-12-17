@@ -12,7 +12,7 @@ chemin ouvrent d'autres choix.
 
 ## Télécharger et lancer
 
-1. Prendre `turnto64-0.4.prg` dans la [dernière version](https://github.com/Stephan83c/turn-to-64/releases/latest).
+1. Prendre `turnto64-0.5.prg` dans la [dernière version](https://github.com/Stephan83c/turn-to-64/releases/latest).
 2. Sur le C64 Ultimate : réseau branché, **Command Interface** activée.
 3. Lancer le `.prg`, puis appuyer sur **espace**.
 
@@ -28,7 +28,7 @@ La partie est gardée sous le nom que vous tapez. Il n'y a pas de mot de passe :
 
 **Livres** : *La Tour de sel* (français, anglais, espagnol), *Le Puits* (français, anglais, espagnol).
 
-**Limites** : essayé seulement sur un C64 Ultimate PAL, à 1 MHz et sans REU (elle est facultative). Deux C64 derrière la même connexion Internet
+**Limites** : essayé seulement sur un C64 Ultimate, en modes PAL et NTSC, à 1 MHz ; la REU est facultative. Deux C64 derrière la même connexion Internet
 se coupent l'un l'autre.
 
 Une question, un défaut ? Ouvrez une [issue](https://github.com/Stephan83c/turn-to-64/issues).
@@ -37,12 +37,12 @@ Une question, un défaut ? Ouvrez une [issue](https://github.com/Stephan83c/turn
 
 The C64 connects to `boombass.net`, which serves the books: read a paragraph, choose what happens next.
 
-1. Get `turnto64-0.4.prg` from the [latest release](https://github.com/Stephan83c/turn-to-64/releases/latest).
+1. Get `turnto64-0.5.prg` from the [latest release](https://github.com/Stephan83c/turn-to-64/releases/latest).
 2. On the C64 Ultimate, connect to the network and enable the **Command Interface**.
 3. Run the `.prg`, press **space**, pick your language.
 
 Keys: 1-9 choose, space next page, F1 items, F3 reread, F5 music, F7 library, then quit. Your game is saved under the name you type; there is no
-password, so pick an unusual one. Both books, *The Salt Tower* and *The Well*, are available in English. Tested on a PAL machine only.
+password, so pick an unusual one. Both books, *The Salt Tower* and *The Well*, are available in English. Tested on one C64 Ultimate, in PAL and NTSC modes.
 
 ## Licence
 
