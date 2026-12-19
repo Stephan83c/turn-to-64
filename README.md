@@ -5,9 +5,9 @@
 
 ![Écran de démarrage](images/ecran1.png)
 
+<img src="images/ville1.png" width="49%" alt="La Ville qui marche, page de garde"> <img src="images/ville2.png" width="49%" alt="La Ville qui marche, Trois-Ula et Blip">
 <img src="images/couronne1.png" width="49%" alt="La Couronne, page de garde"> <img src="images/couronne2.png" width="49%" alt="La Couronne, l'auberge">
 <img src="images/station1.png" width="49%" alt="La Station 64, page de garde"> <img src="images/station2.png" width="49%" alt="La Station 64, la salle commune">
-<img src="images/ecran2.png" width="49%" alt="La Tour de sel, page de garde"> <img src="images/ecran3.png" width="49%" alt="La Tour de sel, un paragraphe">
 
 Le C64 se connecte au serveur `boombass.net`, qui propose les livres. On lit un paragraphe, on choisit la suite ; les objets trouvés en
 chemin ouvrent d'autres choix.
@@ -32,15 +32,17 @@ La partie est gardée sous le nom que vous tapez. Il n'y a pas de mot de passe :
 
 Tous en français, anglais et espagnol. Un nouveau livre apparaît dans la bibliothèque sans rien retélécharger.
 
-- **La Couronne** (nouveau) : chaque hiver, le village donne son or au dragon. Cette année, les coffres sont vides. Vous descendez le lui dire, avec une
+- **La Ville qui marche** (nouveau) : votre ville vit sur le dos d'Oum, une bête géante qui marche sans fin vers le soleil. Et voilà qu'Oum
+  s'arrête. Derrière elle, la nuit avance. Science-fiction, 76 paragraphes, 6 fins, 15 à 20 minutes, dès 10 ans.
+- **La Couronne** : chaque hiver, le village donne son or au dragon. Cette année, les coffres sont vides. Vous descendez le lui dire, avec une
   forgeronne et un conteur. Aventure sans dés, 74 paragraphes, 6 fins, 15 à 20 minutes, dès 10 ans.
 - **La Station 64** : décembre 1986, dans l'Arctique. Vous venez relever l'équipe d'une station radio. Elle est vide, le café est encore
   chaud, et à la radio une voix donne l'heure de demain : la vôtre. 64 paragraphes, 5 fins, 15 à 20 minutes, dès 12 ans.
-- **La Tour de sel** : une nuit dans un phare éteint. 16 paragraphes, 5 fins, 5 à 10 minutes, tout public.
-- **Le Puits** : une histoire très courte, en 5 paragraphes.
 
 **Limites** : essayé seulement sur un C64 Ultimate, en modes PAL et NTSC, à 1 MHz ; la REU est facultative. Deux C64 derrière la même connexion Internet
 se coupent l'un l'autre.
+
+**Fait avec l'aide d'une IA** (Claude) : code, histoires, images, musiques et traductions.
 
 Une question, un défaut ? Ouvrez une [issue](https://github.com/Stephan83c/turn-to-64/issues).
 
@@ -57,12 +59,14 @@ password, so pick an unusual one. Tested on one C64 Ultimate, in PAL and NTSC mo
 
 **Books**, all in English, French and Spanish; a new book shows up in the library without a new download:
 
-- **The Crown** (new): every winter, the village gives its gold to the dragon. This year, the chests are empty. You go down to tell him so, with a
+- **The City That Walks** (new): your city lives on the back of Oum, a giant beast who walks forever towards the sun. And now Oum has stopped.
+  Behind her, the night is coming. Science fiction, 76 paragraphs, 6 endings, 15 to 20 minutes, ages 10 and up.
+- **The Crown**: every winter, the village gives its gold to the dragon. This year, the chests are empty. You go down to tell him so, with a
   blacksmith and a storyteller. An adventure without dice, 74 paragraphs, 6 endings, 15 to 20 minutes, ages 10 and up.
 - **Station 64**: December 1986, in the Arctic. You come to relieve the crew of a radio station. It is empty, the coffee is still hot, and on the
   radio a voice gives tomorrow's time: yours. 64 paragraphs, 5 endings, 15 to 20 minutes, ages 12 and up.
-- **The Salt Tower**: a night in a dark lighthouse. 16 paragraphs, 5 endings, 5 to 10 minutes, all ages.
-- **The Well**: a very short story, in 5 paragraphs.
+
+**Made with the help of an AI** (Claude): code, stories, pictures, music and translations.
 
 ## Licence
 
