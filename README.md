@@ -4,8 +4,9 @@
 *Illustrated gamebooks with music for the Commodore 64 Ultimate. [English below](#english).*
 
 ![Écran de démarrage](images/ecran1.png)
-![La Tour de sel, page de garde](images/ecran2.png)
-![La Tour de sel, un paragraphe](images/ecran3.png)
+
+<img src="images/station1.png" width="49%" alt="La Station 64, page de garde"> <img src="images/station2.png" width="49%" alt="La Station 64, la salle commune">
+<img src="images/ecran2.png" width="49%" alt="La Tour de sel, page de garde"> <img src="images/ecran3.png" width="49%" alt="La Tour de sel, un paragraphe">
 
 Le C64 se connecte au serveur `boombass.net`, qui propose les livres. On lit un paragraphe, on choisit la suite ; les objets trouvés en
 chemin ouvrent d'autres choix.
@@ -26,7 +27,14 @@ chemin ouvrent d'autres choix.
 
 La partie est gardée sous le nom que vous tapez. Il n'y a pas de mot de passe : choisissez un nom peu courant.
 
-**Livres** : *La Tour de sel* (français, anglais, espagnol), *Le Puits* (français, anglais, espagnol).
+## Les livres
+
+Tous en français, anglais et espagnol. Un nouveau livre apparaît dans la bibliothèque sans rien retélécharger.
+
+- **La Station 64** (nouveau) : décembre 1986, dans l'Arctique. Vous venez relever l'équipe d'une station radio. Elle est vide, le café est encore
+  chaud, et à la radio une voix donne l'heure de demain : la vôtre. 64 paragraphes, 5 fins, 15 à 20 minutes, dès 12 ans.
+- **La Tour de sel** : une nuit dans un phare éteint. 16 paragraphes, 5 fins, 5 à 10 minutes, tout public.
+- **Le Puits** : une histoire très courte, en 5 paragraphes.
 
 **Limites** : essayé seulement sur un C64 Ultimate, en modes PAL et NTSC, à 1 MHz ; la REU est facultative. Deux C64 derrière la même connexion Internet
 se coupent l'un l'autre.
@@ -42,7 +50,14 @@ The C64 connects to `boombass.net`, which serves the books: read a paragraph, ch
 3. Run the `.prg`, press **space**, pick your language.
 
 Keys: 1-9 choose, space next page, F1 items, F3 reread, F5 music, F7 library, then quit. Your game is saved under the name you type; there is no
-password, so pick an unusual one. Both books, *The Salt Tower* and *The Well*, are available in English. Tested on one C64 Ultimate, in PAL and NTSC modes.
+password, so pick an unusual one. Tested on one C64 Ultimate, in PAL and NTSC modes.
+
+**Books**, all in English, French and Spanish; a new book shows up in the library without a new download:
+
+- **Station 64** (new): December 1986, in the Arctic. You come to relieve the crew of a radio station. It is empty, the coffee is still hot, and on the
+  radio a voice gives tomorrow's time: yours. 64 paragraphs, 5 endings, 15 to 20 minutes, ages 12 and up.
+- **The Salt Tower**: a night in a dark lighthouse. 16 paragraphs, 5 endings, 5 to 10 minutes, all ages.
+- **The Well**: a very short story, in 5 paragraphs.
 
 ## Licence
 
