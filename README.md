@@ -18,6 +18,8 @@ chemin ouvrent d'autres choix.
 2. Sur le C64 Ultimate : réseau branché, **Command Interface** activée.
 3. Lancer le `.prg`, puis appuyer sur **espace**.
 
+Prérequis, réglages pas à pas et pannes courantes : [`README.txt`](https://github.com/Stephan83c/turn-to-64/releases/latest/download/README.txt) (anglais et français).
+
 | Touche | Effet |
 |---|---|
 | 1 à 9 | choisir |
@@ -53,6 +55,8 @@ The C64 connects to `boombass.net`, which serves the books: read a paragraph, ch
 1. Get `turnto64-0.5.prg` from the [latest release](https://github.com/Stephan83c/turn-to-64/releases/latest).
 2. On the C64 Ultimate, connect to the network and enable the **Command Interface**.
 3. Run the `.prg`, press **space**, pick your language.
+
+Requirements, step-by-step setup and troubleshooting: [`README.txt`](https://github.com/Stephan83c/turn-to-64/releases/latest/download/README.txt) (English and French).
 
 Keys: 1-9 choose, space next page, F1 items, F3 reread, F5 music, F7 library, then quit. Your game is saved under the name you type; there is no
 password, so pick an unusual one. Tested on one C64 Ultimate, in PAL and NTSC modes.
